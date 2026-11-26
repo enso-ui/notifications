@@ -110,7 +110,7 @@ export default {
 
                 notification.onclick = () => {
                     if (path) {
-                        this.$router.push({ path })
+                        this.$router.push(path)
                             .catch(this.routerErrorHandler);
                     }
 
@@ -178,7 +178,7 @@ export default {
                     notification.read_at = data.read_at;
 
                     if (notification.data.path && notification.data.path !== '#') {
-                        this.$router.push({ path: notification.data.path })
+                        this.$router.push(notification.data.path)
                             .catch(this.routerErrorHandler);
                     }
                 }).catch(this.errorHandler);

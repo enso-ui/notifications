@@ -137,7 +137,7 @@ export default {
                     eventBus.$emit('read-notification', notification);
 
                     if (notification.data.path && notification.data.path !== '#') {
-                        this.$router.push({ path: notification.data.path })
+                        this.$router.push(notification.data.path)
                             .catch(this.routerErrorHandler);
                     }
                 }).catch(this.errorHandler);

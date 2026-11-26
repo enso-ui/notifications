@@ -52,6 +52,10 @@ Common imports:
 - wraps the core renderless notifications controller
 - renders unread count, dropdown items, and mark-all-as-read actions
 
+Notification `data.path` accepts a URL path string or a Vue Router location
+object, such as `{ name: "projects.show", params: { project: 42 } }`. The inbox,
+navbar, and desktop notification clicks use the same destination format.
+
 ### Settings component
 
 `src/bulma/components/settings/ToastrPosition.vue`
